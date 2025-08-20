@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro</title>
+    <link rel="stylesheet" href="css/registro.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <main class="register-container">
+        <div class="register-card">
+
+            <div id="step-1" class="step-panel active">
+                <div class="header">
+                    <h2>Únete a nosotros</h2>
+                    <p>Crea tu cuenta de forma rápida.</p>
+                </div>
+                
+                <div class="social-register">
+                    <button id="google-signin-btn" class="social-btn google-btn">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Google_%22G%22_logo.svg/1024px-Google_%22G%22_logo.svg.png" alt="Google Logo">
+                        Registrarse con Google
+                    </button>
+                </div>
+
+                <div class="divider">
+                    <span>o con tu correo</span>
+                </div>
+
+                <form id="manual-register-form">
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" required placeholder="Correo electrónico">
+                    </div>
+                    <div class="form-group">
+                        <input type="password" id="password" name="password" required placeholder="Contraseña">
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="dni" name="dni" required placeholder="DNI">
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="phone" name="phone" required placeholder="Número de teléfono">
+                    </div>
+                    <button type="submit" class="main-btn">Crear Cuenta</button>
+                        <div class="form-group" style="text-align:center; margin-top: 1em;">
+                            <span>¿Ya tienes cuenta? <a href="login.html">Inicia sesión aquí</a></span>
+                        </div>
+                </form>
+
+            </div>
+
+            <div id="step-2" class="step-panel">
+                <div class="header">
+                    <h2>Completa tu perfil</h2>
+                    <p>Por favor, dinos un poco más sobre ti.</p>
+                </div>
+                <form id="additional-info-form">
+                    <div class="form-group">
+                        <input type="text" id="google-dni" name="google-dni" required placeholder="DNI">
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="google-phone" name="google-phone" required placeholder="Número de teléfono">
+                    </div>
+                    <button type="submit" class="main-btn">Completar Registro</button>
+                </form>
+            </div>
+
+        </div>
+    </main>
+
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+    <script src="js/registro.js"></script>
+
+</body>
+</html>
